@@ -1,0 +1,197 @@
+/* ===========================
+   SIDEBAR — BASE
+=========================== */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: linear-gradient(180deg, #2b3a55 0%, #1b2537 100%);
+  color: #fff;
+  padding: 28px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.2);
+  transition: width 0.3s ease;
+  z-index: 1000;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+.sidebar h4 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 32px;
+}
+
+
+/* ===========================
+   MENU ITEM
+=========================== */
+.sidebar a {
+  display: flex;
+  align-items: center;
+  padding: 16px 28px;
+  color: #dbe2ef;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-left: 4px solid transparent;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 6px;
+  transition: 0.25s ease;
+}
+
+.sidebar a svg {
+  font-size: 20px;
+  margin-right: 12px;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border-left: 4px solid #4e9eff;
+  transform: translateX(2px);
+}
+
+.sidebar a.active {
+  background: rgba(255, 255, 255, 0.15);
+  border-left: 4px solid #4e9eff;
+  color: #fff;
+  font-weight: 600;
+  transform: translateX(2px);
+}
+
+
+/* ===========================
+   LOGOUT BUTTON
+=========================== */
+.logout-section button {
+  border: none;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 600;
+  font-size: 15px;
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  transition: 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.logout-section button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+
+/* ===========================
+   COLLAPSE BUTTON
+=========================== */
+.collapse-btn {
+  background: none;
+  /* ✅ không background */
+  border: none;
+  /* ✅ không khung */
+  color: #fff;
+  font-size: 22px;
+  margin-left: 12px;
+  margin-bottom: 20px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: opacity 0.25s ease, transform 0.15s ease;
+}
+
+.collapse-btn:hover {
+  opacity: 0.7;
+  transform: scale(1.1);
+}
+
+
+/* ===========================
+   COLLAPSED SIDEBAR
+=========================== */
+.sidebar.collapsed {
+  width: 80px;
+}
+
+.sidebar.collapsed h4 {
+  display: none;
+}
+
+.sidebar.collapsed a {
+  justify-content: center;
+  padding: 14px 0;
+}
+
+.sidebar.collapsed a span {
+  display: none;
+}
+
+.sidebar.collapsed svg {
+  margin-right: 0 !important;
+}
+
+.sidebar.collapsed .logout-section button span {
+  display: none;
+}
+
+.sidebar.collapsed .logout-section button {
+  width: 50px !important;
+  padding: 10px;
+}
+
+
+/* ===========================
+   RESPONSIVE (MOBILE)
+=========================== */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 10px 0;
+  }
+
+  .collapse-btn {
+    display: none;
+  }
+
+  .sidebar a {
+    padding: 10px 14px;
+    border-left: none;
+  }
+
+  .sidebar a.active {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .logout-section button {
+    display: none;
+  }
+}
+
+.submenu-item {
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.submenu-item:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+}

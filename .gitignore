@@ -1,0 +1,6 @@
+/apollolib_backend/env.property
+/apollolib_backend/target/
+/apollolib_frontend/node_modules/
+/apollolib_frontend/build/
+/query/
+**/.idea/

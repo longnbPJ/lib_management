@@ -1,0 +1,80 @@
+spring:
+  config:
+    import: optional:file:./env.property[.properties],optional:file:./apollolib_backend/env.property[.properties]
+  application:
+    name: Apollo-library
+  profiles:
+    active: dev
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=librarydb;encrypt=true;trustServerCertificate=true
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.SQLServerDialect
+
+  # Email Configuration
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+        transport:
+          protocol: smtp
+
+ghn:
+  from-district-id: 1808
+  from-ward-code: "1B1919"
+
+vnpay:
+  tmn-code: ${VNPAY_TMN_CODE}
+  hash-secret: ${VNPAY_HASH_SECRET}
+  version: "2.1.0"
+  command: "pay"
+  order-type: "other"
+  currency-code: "VND"
+  locale: "vn"
+  expire-time: 15
+
+app:
+  email-token:
+    expiry-minutes: 120
+
+servlet:
+  multipart:
+    enabled: true
+    max-file-size: 10MB
+    max-request-size: 10MB
+
+websocket:
+  allowedOrigins: "*"
+
+server:
+  port: 8080
+  forward-headers-strategy: native
+
+jwt:
+  signerKey: ${JWT_SIGNER_KEY}
+  valid-duration: 15
+  refreshable-duration: 2880
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html

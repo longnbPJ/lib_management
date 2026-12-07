@@ -1,0 +1,54 @@
+/* Hiệu ứng modal fade + slide */
+.custom-modal .modal-dialog {
+  transform: translateY(20px);
+  opacity: 0;
+  transition: all 0.25s ease-out;
+}
+
+.custom-modal.show .modal-dialog {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Khung tổng thể */
+.modal-content {
+  border-radius: 16px !important;
+  border: none !important;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.18);
+}
+
+/* Header gradient nhẹ */
+.custom-modal-header {
+  background: linear-gradient(to right, #f9fafb, #eef1f5);
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 16px 16px 0 0 !important;
+}
+
+/* Card nội dung */
+.notification-card {
+  background: #ffffff;
+  border: 1px solid #ececec;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+/* Bảng scroll mượt */
+.recipient-table-wrapper {
+  max-height: 340px;
+  overflow-y: auto;
+  border-radius: 10px;
+  border: 1px solid #e1e1e1;
+}
+
+/* Input search đẹp */
+.search-box {
+  border-radius: 10px !important;
+  padding: 10px !important;
+  border: 1px solid #dcdcdc !important;
+  transition: 0.2s;
+}
+
+.search-box:focus {
+  border-color: #ff5f5f !important;
+  box-shadow: 0 0 0 2px rgba(255,95,95,0.25);
+}

@@ -1,0 +1,52 @@
+.realtime-toast {
+  position: fixed;
+  top: 85px;
+  right: 20px;
+  width: 320px;
+  background: #fff;
+  border-radius: 10px;
+  z-index: 99999;
+  animation: slideIn 0.4s ease, fadeOut 0.4s ease 3.6s forwards;
+}
+
+.toast-header {
+  padding: 10px 15px;
+  background: #ffeaea;
+  border-radius: 10px 10px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toast-body {
+  padding: 12px 15px;
+}
+
+.toast-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.toast-content {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(120%);
+  }
+}

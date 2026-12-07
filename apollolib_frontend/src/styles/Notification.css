@@ -1,0 +1,110 @@
+/* === Khung item === */
+.notification-item {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e6e6e6;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.notification-item:hover {
+  background: #f8faff;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+/* CHƯA ĐỌC */
+.notification-item.unread {
+  border-left: 4px solid #ff4d4f;
+  background: #fff4f4;
+}
+
+/* ĐÃ ĐỌC — ẩn dot */
+.notification-item.read .status-dot {
+  display: none !important;
+}
+
+/* KHI MỞ — hiệu ứng glow */
+.notification-item.opening {
+  border-left: 4px solid #3b82f6 !important;
+  background: #f0f6ff !important;
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.35);
+  animation: glowFade 0.35s ease;
+}
+
+@keyframes glowFade {
+  from {
+    box-shadow: 0 0 0 rgba(59, 130, 246, 0);
+  }
+  to {
+    box-shadow: 0 0 12px rgba(59, 130, 246, 0.35);
+  }
+}
+
+/* === TITLE === */
+.notif-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: #2d2d2d;
+}
+
+.new-badge {
+  background: #ff4d4f;
+  color: white;
+  font-size: 12px;
+  padding: 3px 7px;
+  border-radius: 6px;
+  margin-left: 8px;
+}
+
+/* Dot đỏ */
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background: #ff4d4f;
+  border-radius: 50%;
+}
+
+/* Mũi tên xoay */
+.arrow-icon {
+  font-size: 16px;
+  transition: transform 0.25s ease;
+  display: inline-block;
+}
+
+.arrow-icon.open {
+  transform: rotate(180deg);
+}
+
+/* Nội dung */
+.notif-content {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #eaeaea;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* Xuống dòng chuẩn */
+.notif-content p {
+  white-space: pre-wrap;        /* giữ đúng xuống dòng như lúc gửi */
+  word-break: break-word;       /* vẫn tự xuống dòng nếu chữ dài */
+}
+
+
+/* Animation bung xuống */
+.fade-down {
+  animation: fadeDown 0.25s ease;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

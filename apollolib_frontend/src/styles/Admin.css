@@ -1,0 +1,21 @@
+.admin-page,
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f9fafc;
+    font-family: "Inter", sans-serif;
+}
+
+.admin-content {
+    flex: 1;
+    margin-left: 0px;
+    margin-top: 50px;
+    padding: 30px 50px;
+    background: #f5f7fb;
+    transition: margin-left 0.3s ease;
+}
+
+.placeholder-light::placeholder {
+    color: #b8b8b8;
+    opacity: 1;
+}

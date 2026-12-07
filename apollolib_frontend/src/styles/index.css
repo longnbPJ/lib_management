@@ -1,0 +1,53 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #f8f9fa, #eef2f3);
+  position: relative;
+  height: 400px;
+  padding: 80px 0;
+}
+.hero-book {
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  width: 200px;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Book cards */
+.book-card {
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+.book-card img {
+  transition: transform 0.3s;
+}
+.book-card:hover img {
+  transform: scale(1.05);
+}
+.book-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 90, 90, 0.85);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.book-card:hover .book-overlay {
+  opacity: 1;
+}
+
+/* Feature Bar */
+.feature-bar i {
+  transition: 0.3s;
+}
+.feature-bar i:hover {
+  transform: scale(1.2);
+}

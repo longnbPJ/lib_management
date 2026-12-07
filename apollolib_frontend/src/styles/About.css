@@ -1,0 +1,29 @@
+.hero-title,
+.section-title,
+.policy-title,
+.value-title {
+  color: #d32f2f !important; /* đỏ đậm */
+}
+
+.value-card,
+.policy-card {
+  background: #fff;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.value-card:hover,
+.policy-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.section-image {
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+.policy-card {
+  min-height: 180px; /* hoặc 240 / 260 tùy bố cục */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* giữ nội dung bên trên */
+}

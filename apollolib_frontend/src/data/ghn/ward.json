@@ -1,0 +1,8 @@
+[
+  { "WardCode": "001", "DistrictID": 101, "WardName": "Phường Phúc Xá" },
+  { "WardCode": "002", "DistrictID": 101, "WardName": "Phường Trúc Bạch" },
+  { "WardCode": "003", "DistrictID": 102, "WardName": "Phường Hàng Bạc" },
+  { "WardCode": "101", "DistrictID": 201, "WardName": "Phường Bến Nghé" },
+  { "WardCode": "102", "DistrictID": 202, "WardName": "Phường Võ Thị Sáu" },
+  { "WardCode": "201", "DistrictID": 301, "WardName": "Phường Hải Châu 1" }
+]

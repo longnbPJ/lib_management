@@ -1,0 +1,19 @@
+ghn:
+  base-url: "https://online-gateway.ghn.vn/shiip/public-api"
+  token: ${GHN_PROD_TOKEN}
+  shop-id: ${GHN_PROD_SHOP_ID}
+
+vnpay:
+  pay-url: "https://pay.vnpay.vn/vpcpay.html"
+  api-url: "https://merchant.vnpay.vn/merchant_webapi/api/transaction"
+  return-url: "http://apollolib.io.vn/api/payments/vnpay/return"
+  ipn-url: "http://apollolib.io.vn/api/payments/vnpay/ipn"
+
+cloudinary:
+  cloud-name: ${CLOUDINARY_CLOUD_NAME_PROD}
+  api-key: ${CLOUDINARY_API_KEY_PROD}
+  api-secret: ${CLOUDINARY_API_SECRET_PROD}
+
+app:
+  frontend:
+    base-url: http://apollolib.io.vn

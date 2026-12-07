@@ -1,0 +1,19 @@
+ghn:
+  base-url: "https://dev-online-gateway.ghn.vn/shiip/public-api"
+  token: ${GHN_DEV_TOKEN}
+  shop-id: ${GHN_DEV_SHOP_ID}
+
+vnpay:
+  pay-url: "https://sandbox.vnpayment.vn/paymentv2/vpcpay.html"
+  api-url: "https://sandbox.vnpayment.vn/merchant_webapi/api/transaction"
+  return-url: "http://localhost:8080/api/payments/vnpay/return"
+  ipn-url: "http://localhost:8080/api/payments/vnpay/ipn"
+
+cloudinary:
+  cloud-name: ${CLOUDINARY_CLOUD_NAME_DEV}
+  api-key: ${CLOUDINARY_API_KEY_DEV}
+  api-secret: ${CLOUDINARY_API_SECRET_DEV}
+
+app:
+  frontend:
+    base-url: http://localhost:3000
